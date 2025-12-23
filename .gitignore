@@ -337,3 +337,4 @@ cython_debug/
 /nirodha-yoga-core/data/train_32x32.mat
 /nirodha-yoga-core/data/usps.bz2
 /nirodha-yoga-core/data/usps.t.bz2
+/kitti_data/
